@@ -41,6 +41,9 @@ importers:
       '@gleanwork/api-client':
         specifier: ^0.13.4
         version: 0.13.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gleanwork/docusaurus-plugin-feature-flags':
+        specifier: workspace:*
+        version: link:packages/docusaurus-plugin-feature-flags
       '@gleanwork/docusaurus-theme-glean':
         specifier: workspace:*
         version: link:packages/docusaurus-theme-glean
@@ -274,6 +277,18 @@ importers:
       typescript:
         specifier: ~5.9.3
         version: 5.9.3
+
+  packages/docusaurus-plugin-feature-flags:
+    dependencies:
+      '@docusaurus/core':
+        specifier: ^3.0.0
+        version: 3.9.2(@docusaurus/faster@3.9.2(@docusaurus/types@3.9.2(@swc/core@1.13.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@mdx-js/react@3.1.1(@types/react@19.2.10)(react@18.3.1))(@rspack/core@1.5.2)(@swc/core@1.13.5)(lightningcss@1.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+      '@docusaurus/plugin-content-docs':
+        specifier: ^3.0.0
+        version: 3.9.2(@docusaurus/faster@3.9.2(@docusaurus/types@3.9.2(@swc/core@1.13.5)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@mdx-js/react@3.1.1(@types/react@19.2.10)(react@18.3.1))(@rspack/core@1.5.2)(@swc/core@1.13.5)(lightningcss@1.30.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+      react:
+        specifier: ^18.0.0
+        version: 18.3.1
 
   packages/docusaurus-theme-glean:
     dependencies:
